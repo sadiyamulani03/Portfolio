@@ -2,7 +2,7 @@
 
 > *Cyberpunk-themed personal portfolio built from scratch with HTML, CSS & Vanilla JS.*
 
-🌐 **Live:** [sadiyamulani03.github.io/Portfolio](https://sadiyamulani03.github.io/Portfolio/)
+🌐 **Live:** https://portfolio-sadiyamulani03s-projects.vercel.app/
 
 ![GitHub last commit](https://img.shields.io/github/last-commit/sadiyamulani03/Portfolio?style=flat-square)
 ![Repo size](https://img.shields.io/github/repo-size/sadiyamulani03/Portfolio?style=flat-square)
